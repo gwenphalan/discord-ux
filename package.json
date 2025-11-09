@@ -1,0 +1,40 @@
+{
+  "name": "discord-ux",
+  "version": "0.1.0",
+  "description": "A declarative UI framework for Discord bots that separates UI from logic",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "ui",
+    "framework",
+    "components",
+    "templates",
+    "declarative"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "peerDependencies": {
+    "discord.js": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
+
+
+
+
